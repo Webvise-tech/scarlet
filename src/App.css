@@ -1,0 +1,272 @@
+/* Header */
+.site-header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 100;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1rem 2rem;
+  background: rgba(92, 14, 38, 0.95);
+  color: var(--white);
+  backdrop-filter: blur(8px);
+}
+
+.site-header .logo {
+  font-family: var(--serif);
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--white);
+}
+
+.site-header .logo:hover {
+  color: var(--off-white);
+}
+
+.site-header nav {
+  display: flex;
+  gap: 2rem;
+}
+
+.site-header nav a {
+  color: var(--white);
+  font-weight: 500;
+  font-size: 0.95rem;
+}
+
+.site-header nav a:hover {
+  color: var(--off-white);
+}
+
+@media (max-width: 640px) {
+  .site-header {
+    padding: 0.75rem 1rem;
+  }
+  .site-header nav {
+    gap: 1.25rem;
+  }
+}
+
+/* Hero */
+.hero {
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 6rem 2rem 4rem;
+  background-color: var(--scarlet-dark);
+  background-size: 85%;
+  background-position: center;
+  background-repeat: no-repeat;
+  color: var(--white);
+  text-align: center;
+  overflow: hidden;
+}
+
+.hero-bg {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(160deg, rgba(92, 14, 38, 0.75) 0%, rgba(139, 21, 56, 0.6) 50%, rgba(92, 14, 38, 0.75) 100%);
+}
+
+.hero-content {
+  position: relative;
+  z-index: 1;
+  max-width: 560px;
+}
+
+.hero h1 {
+  color: var(--white);
+  margin-bottom: 0.25em;
+}
+
+.hero-tagline {
+  font-family: var(--serif);
+  font-size: clamp(1.1rem, 2.5vw, 1.35rem);
+  font-style: italic;
+  color: rgba(255, 255, 255, 0.9);
+  margin-bottom: 2rem;
+}
+
+.cta {
+  display: inline-block;
+  padding: 0.85rem 2rem;
+  background: var(--white);
+  color: var(--scarlet-dark);
+  font-weight: 600;
+  font-size: 1rem;
+  border-radius: 4px;
+  transition: background 0.2s, color 0.2s, transform 0.2s;
+}
+
+.cta:hover {
+  background: var(--off-white);
+  color: var(--scarlet);
+  transform: translateY(-2px);
+}
+
+/* About */
+.about {
+  padding: 4rem 2rem;
+  background: var(--white);
+  color: var(--text);
+}
+
+.about-inner {
+  max-width: 640px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.about h2 {
+  color: var(--scarlet-dark);
+  margin-bottom: 1rem;
+}
+
+.about-lead {
+  font-size: 1.15rem;
+  color: var(--text-muted);
+  margin-bottom: 1rem;
+}
+
+.about p {
+  color: var(--text-muted);
+}
+
+/* Contact */
+.contact {
+  padding: 4rem 2rem;
+  background: var(--off-white);
+  color: var(--text);
+}
+
+.contact-inner {
+  max-width: 900px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.contact h2 {
+  color: var(--scarlet-dark);
+  margin-bottom: 2rem;
+}
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1.5rem;
+  text-align: left;
+}
+
+.contact-card {
+  background: var(--white);
+  padding: 1.5rem;
+  border-radius: 8px;
+  border: 1px solid rgba(139, 21, 56, 0.12);
+}
+
+.contact-label {
+  display: block;
+  font-size: 0.8rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--scarlet);
+  margin-bottom: 0.5rem;
+}
+
+.contact-card p {
+  margin: 0;
+  color: var(--text);
+  font-size: 0.95rem;
+}
+
+.contact-card a {
+  color: var(--scarlet);
+}
+
+.contact-card a:hover {
+  text-decoration: underline;
+}
+
+/* Map */
+.map-section {
+  padding: 4rem 2rem 3rem;
+  background: var(--white);
+}
+
+.map-section h2 {
+  text-align: center;
+  color: var(--scarlet-dark);
+  margin-bottom: 1.5rem;
+}
+
+.map-wrap {
+  max-width: 1000px;
+  margin: 0 auto;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 4px 20px rgba(92, 14, 38, 0.12);
+}
+
+.map-wrap iframe {
+  display: block;
+}
+
+/* Footer */
+.site-footer {
+  padding: 2.5rem 2rem;
+  background: var(--scarlet-dark);
+  color: var(--white);
+  text-align: center;
+}
+
+.footer-inner {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.footer-logo {
+  font-family: var(--serif);
+  font-size: 1.35rem;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+}
+
+.footer-copy {
+  font-size: 0.9rem;
+  color: rgba(255, 255, 255, 0.8);
+  margin-bottom: 1rem;
+}
+
+.footer-nav {
+  display: flex;
+  justify-content: center;
+  gap: 1.5rem;
+}
+
+.footer-nav a {
+  color: rgba(255, 255, 255, 0.9);
+  font-size: 0.9rem;
+}
+
+.footer-nav a:hover {
+  color: var(--white);
+}
+
+@media (max-width: 640px) {
+  .hero {
+    padding: 5rem 1.5rem 3rem;
+  }
+  .about,
+  .contact,
+  .map-section {
+    padding: 3rem 1.5rem;
+  }
+  .contact-grid {
+    grid-template-columns: 1fr;
+  }
+}
